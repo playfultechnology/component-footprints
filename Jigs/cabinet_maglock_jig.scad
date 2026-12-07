@@ -1,20 +1,5 @@
 /*
  CABINET MAGLOCK + ENGAGING CATCH — COMPONENT POSITIONING FIXTURE
- Physical seating floors; independent component Z positions (millimetres).
- Reinforced full-height side cheeks follow the existing connecting arms.
-
- Compared with the previous version:
- * The lock pocket has a SOLID FLOOR up to maglock_base_z; it does NOT
-   merely extend the perimeter rails downward.
- * The upright catch has a solid horizontal bottom ledge whose TOP is
-   catch_base_z. Both seats are positioned in the assembly coordinate system.
- * The geometry automatically extends down to a common print-bed datum.
- * The lock floor has holes in the three actual SVG-derived mounting positions.
- * The engagement mouth is cut clear THROUGH the floor (no internal ledge).
-
- IMPORTANT: The maglock mounting surface is now elevated above the print bed
- by its seat thickness. Check clearance to cabinet mounting surfaces and
- tool accessibility before using the fixture to mark cabinet holes.
 */
 
 // Component seating heights relative to the assembly datum (independent)
